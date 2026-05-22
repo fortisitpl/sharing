@@ -1,0 +1,3 @@
+exec: /scripts/template.sh
+after:
+  - dockerd

@@ -1,0 +1,1 @@
+exec: /usr/bin/dockerd --data-root /disk1/docker
